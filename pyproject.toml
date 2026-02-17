@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "certificate_analyser"
+version = "1.0.0"
+description = "Compare old and new insurance certificates and generate change reports"
+requires-python = ">=3.10"
+dependencies = [
+    "pdfplumber>=0.9.0",
+    "Pillow>=10.0.0",
+    "pytesseract>=0.3.10",
+    "python-dateutil>=2.8.2",
+    "jinja2>=3.1.2",
+    "tabulate>=0.9.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4.0"]
+
+[project.scripts]
+certificate-analyser = "certificate_analyser.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

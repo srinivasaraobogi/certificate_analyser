@@ -1,0 +1,65 @@
+CERTIFICATE OF LIABILITY INSURANCE                    DATE (MM/DD/YYYY)
+                                                      DATE: 01/15/2025
+
+PRODUCER                                              CERTIFICATE NUMBER: COI-2025-00451
+ABC Insurance Agency
+123 Main Street, Suite 400
+Dallas, TX 75201
+Phone: (214) 555-0100
+
+INSURED: Acme Construction LLC
+         456 Industrial Blvd
+         Houston, TX 77001
+         Phone: (713) 555-0200
+         Email: insurance@acmeconstruction.com
+
+INSURER A: National Indemnity Insurance Co          NAIC# 20087
+INSURER B: Hartford Fire Insurance Co               NAIC# 19682
+INSURER C: Zurich American Insurance Co             NAIC# 16535
+
+COVERAGES
+
+COMMERCIAL GENERAL LIABILITY
+  Policy Number: GL-2025-789456
+  Effective Date: 01/01/2025    Expiration Date: 01/01/2026
+  Each Occurrence:                    $1,000,000
+  General Aggregate:                  $2,000,000
+  Products/Completed Ops Aggregate:   $2,000,000
+  Personal & Advertising Injury:      $1,000,000
+  Damage to Rented Premises:          $100,000
+  Medical Expense:                    $5,000
+  Additional Insured: Yes
+  Waiver of Subrogation: Yes
+
+AUTOMOBILE LIABILITY
+  Policy Number: CA-2025-321654
+  Effective Date: 01/01/2025    Expiration Date: 01/01/2026
+  Combined Single Limit:             $1,000,000
+  Bodily Injury:                      $500,000
+  Property Damage:                    $250,000
+
+UMBRELLA LIABILITY
+  Policy Number: UMB-2025-111222
+  Effective Date: 01/01/2025    Expiration Date: 01/01/2026
+  Each Occurrence:                    $5,000,000
+  General Aggregate:                  $5,000,000
+
+WORKERS COMPENSATION
+  Policy Number: WC-2025-998877
+  Effective Date: 01/01/2025    Expiration Date: 01/01/2026
+  Each Accident:                      $1,000,000
+  Disease - Each Employee:            $1,000,000
+  Disease - Policy Limit:             $1,000,000
+  Waiver of Subrogation: Yes
+
+DESCRIPTION OF OPERATIONS:
+Project: Highway I-10 Bridge Rehabilitation - Contract #TX-DOT-2025-0042.
+Acme Construction LLC is performing bridge deck repair and structural reinforcement.
+Certificate holder is named as additional insured per written contract.
+
+CERTIFICATE HOLDER: Texas Department of Transportation
+                    125 E 11th Street
+                    Austin, TX 78701
+
+CANCELLATION: Should any of the above described policies be cancelled before the
+expiration date thereof, notice will be delivered in accordance with the policy provisions.
